@@ -29,7 +29,7 @@ jobs:
       contains(github.event.comment.body, '@claude') ||
       contains(github.event.review.body, '@claude') ||
       (github.event_name == 'issues' && github.event.label.name == 'claude')
-    uses: aatrisgn/TGC.Templates/.github/workflows/claude-agent.yml@main
+    uses: ThyregodConsulting/TGC.Templates/.github/workflows/claude-agent.yml@main
     with:
       runs-on: ${{ vars.AGENT_RUNS_ON || 'ubuntu-latest' }}
       node-version: ''
